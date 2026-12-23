@@ -1,4 +1,4 @@
-# Landing Experiment – Sprint 9
+# Landing Experiment – Sprint 10
 
 This repository contains the analysis carried out during Sprint 10 for a  comercial strategy.
 
@@ -9,8 +9,11 @@ Build an executive dashboard that enables the analysis of sales, clients, and pr
 ## Datasets Used
 
 1.-`hecho_ventas_propiedades` This dataset allow the analysis of sales, commissions, sales channels, and trends over time.
+
 2.-`dim_clientes` This dataset allow the analysis of customer segmentation and purchasing behavior by location or buyer type.
+
 3.-`dim_propiedades` This dataset allow the analysis of property characteristics and their relationship to commercial performance.
+
 4.-`dim_fecha`This dataset allow for temporal analysis.
 
 ### Overview ejecutivo
